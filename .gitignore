@@ -1,0 +1,11 @@
+.DS_Store
+.cursor/
+
+# Xcode
+DerivedData/
+build/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+xcuserdata/
+
